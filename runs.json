@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-28 07:21",
+  "updated": "2026-11-29 07:21",
   "runs": [
+    {
+      "date": "2026-11-29",
+      "found": 13,
+      "new": 0,
+      "closed": 3,
+      "note": "Navegador: Claude in Chrome (una pestaña propia, cerrada al terminar). Estado leído del conector de GitHub; los archivos se bajaron a disco desde la copia publicada (curl). Re-verificadas las 16 ofertas vigentes: la ficha de Chiletrabajos 3890280 (Colegio Maipú, tres cargos) ya declara 'expirado o desactivado' (plazo 28-11-2026): se marcan cerradas. Siguen activas 3884360 (expira 04-01-2027) y 3930181 (expira 25-01-2027); la de LinkedIn de Quinta Normal sigue abierta; las 10 de Directores para Chile siguen listadas con los mismos plazos (79 convocatorias abiertas en el país; 19 Metropolitana, 7 Valparaíso, 8 O'Higgins). Sin convocatorias nuevas en las tres regiones en Directores para Chile (las nuevas son de Tamarugal, Tomé, Valle Diguillín, Llanquihue y otras fuera de alcance; la Escuela de Ed. Diferencial de Lo Barnechea sigue excluida). Plazos próximos: SLEP Los Libertadores 02-12-2026, Cartagena 03-12-2026, María Pinto (Chorombo Bajo) 04-12-2026. Funcionó: LinkedIn (4 consultas: director colegio, profesor historia, inspector general colegio, jefe UTP; solo cargos ya descartados o universitarios, de otras regiones o no escolares), Chiletrabajos (fichas abiertas: 4), WebSearch estándar (3 consultas: concursos jefe UTP SLEP, convivencia escolar, inspector general; devuelven Diario Oficial, Servicio Civil y fichas de Chiletrabajos ya conocidas). Falló: Laborum (0 resultados para jefe de utp). No se revisaron Empleos Públicos, Computrabajo, Indeed ni sitios de SLEP o redes de colegios (por tiempo). Descartadas: encargado de convivencia de colegio subvencionado de Lampa (pide psicólogo/a o asistente social, establecimiento sin nombre); orientador (otro cargo); inspector de patio y de colegio (excluidos); director de colegio de Colchagua de consultora (empleador confidencial); director de ciclo en Viña del Mar vía headhunter (sin establecimiento identificable); rector en Maule (fuera de alcance); direcciones de carrera universitarias."
+    },
     {
       "date": "2026-11-28",
       "found": 16,
