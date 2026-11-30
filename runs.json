@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-29 07:21",
+  "updated": "2026-11-30 07:20",
   "runs": [
+    {
+      "date": "2026-11-30",
+      "found": 13,
+      "new": 0,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña propia, cerrada al terminar). Estado leído del conector de GitHub y comprobado contra la copia publicada (curl). Re-verificadas las 13 ofertas vigentes: Chiletrabajos 3884360 (expira 04-01-2027) y 3930181 (expira 25-01-2027) abren y siguen activas; la de LinkedIn de Quinta Normal sigue abierta ('3 days ago'); las 10 de Directores para Chile siguen listadas con los mismos plazos (79 convocatorias abiertas en el país; 19 Metropolitana, 7 Valparaíso, 8 O'Higgins). Sin convocatorias nuevas en las tres regiones en Directores para Chile (las nuevas son de Tamarugal, Tomé, Valle Diguillín, Llanquihue, Punilla Cordillera y otras fuera de alcance; la Escuela de Ed. Diferencial de Lo Barnechea sigue excluida). Plazos próximos: SLEP Los Libertadores 02-12-2026, Cartagena 03-12-2026, María Pinto (Chorombo Bajo) 04-12-2026. Funcionó: LinkedIn (director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia; dos consultas no entregaron texto legible; resultados universitarios, de otras regiones o no escolares), Empleos Públicos (portada: solo una convocatoria de salud), Chiletrabajos (fichas abiertas: 3), WebSearch estándar (6 consultas: devuelven Diario Oficial, Servicio Civil y fichas de Chiletrabajos ya conocidas). Falló o no se revisó: la categoría de Educación de Chiletrabajos devuelve página no encontrada; no se revisaron Laborum, Computrabajo, Indeed ni sitios de SLEP o redes de colegios (por tiempo). Descartadas: director de aseguramiento de la calidad de instituto profesional en Valparaíso (educación superior); encargado de convivencia de colegio de Quilpué (establecimiento sin nombre, no se pudo abrir la ficha); director de colegio en Rancagua de consultora (empleador confidencial); director de sede de centro educacional vía headhunter (sin establecimiento identificable); rector en Maule (fuera de alcance); direcciones de carrera y docencia universitaria; cargos de otras áreas."
+    },
     {
       "date": "2026-11-29",
       "found": 13,
