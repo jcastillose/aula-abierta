@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-30 07:20",
+  "updated": "2026-12-01 07:21",
   "runs": [
+    {
+      "date": "2026-12-01",
+      "found": 13,
+      "new": 0,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (se eligio el primero de 2 conectados). Archivos base leidos desde GitHub Pages (el conector GitHub devolvio el contenido en linea, no como archivo). Directores para Chile: listado abierto abierto y abre; los 10 concursos vigentes siguen abiertos, sin concursos nuevos en las tres regiones (el unico nuevo en RM es de educacion diferencial, excluido). Chiletrabajos: fichas de Claudio Matte y SNA Educa abren y vigentes; descartados Director media Valparaiso (establecimiento no identificable, requisitos plantilla) y jefatura de humanidades (expirada). LinkedIn: ficha de Quinta Normal vigente; la busqueda por listado dio resultados irrelevantes y luego authwall, no se ingresaron credenciales. Empleos Publicos: portal abre pero sin cargos escolares en las tres regiones identificables. Laborum, Computrabajo, Indeed y 6 busquedas web en la nube sin fichas verificables nuevas. Sin ofertas nuevas."
+    },
     {
       "date": "2026-11-30",
       "found": 13,
