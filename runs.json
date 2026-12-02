@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-01 07:21",
+  "updated": "2026-12-02 07:23",
   "runs": [
+    {
+      "date": "2026-12-02",
+      "found": 13,
+      "new": 0,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (se eligio el primero de 2 conectados, sin indicador inUse). Base leida desde GitHub Pages (el conector devolvio el contenido en linea). Directores para Chile: portal https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx cargo (79 abiertas; RM 19, Valparaiso 7, O'Higgins 8): las 13 ofertas vigentes siguen publicadas, sin concursos nuevos en las 3 regiones (se descarta Escuela de Ed. Diferencial Lo Barnechea por ser educacion especial). LinkedIn (geoId 104621616, f_TPR=r604800): director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia y coordinador academico colegio abiertas; sin resultados educativos nuevos en las 3 regiones; ficha de Quinta Normal sigue activa. Chiletrabajos: fichas de Claudio Matte (expira 04-01-2027) y SNA Educa Talagante (expira 25-01-2027) abren y vigentes; otras fichas abiertas y descartadas: Director/a Rancagua (empresa confidencial, exige 3 anos en liderazgo), Director FAE Rancagua (psicologia/trabajo social, expirado), Jefe depto humanidades Providencia (expirado), Profesor Historia PAES (preuniversitario), reemplazo Historia Valparaiso (expirado), reemplazo Historia Santiago (expirado), Profesor Basica Historia Curicó (fuera de region), Lenguaje Maipu (otra asignatura). Laborum: busqueda director-de-colegio con 0 resultados y profesor-de-historia no cargo el listado. Empleos Publicos, sitios de SLEP, Computrabajo, Indeed y redes de colegios no se alcanzaron a revisar en el navegador; busquedas en nube (WebSearch, 9 consultas) solo devolvieron enlaces de Chiletrabajos ya considerados. Computrabajo, Indeed y Empleos Publicos quedan pendientes para la proxima ejecucion. Chiletrabajos: javascript_tool bloqueado por el lector; el listado por categoria devolvio pagina no encontrada."
+    },
     {
       "date": "2026-12-01",
       "found": 13,
