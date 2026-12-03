@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-02 07:23",
+  "updated": "2026-12-03 07:22",
   "runs": [
+    {
+      "date": "2026-12-03",
+      "found": 13,
+      "new": 1,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (se eligió el primero de la lista, sin indicador de uso). GitHub conectó para leer data.json y merge.py pero runs.json se descargó del sitio publicado con curl. Directores para Chile: portal https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx funcionó (78 convocatorias abiertas, sin nuevas en RM, Valparaíso ni O'Higgins; SLEP Los Libertadores ya no figura, se marca cerrada). LinkedIn (geoId 104621616, 5 consultas: director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia) funcionó; solo una oferta nueva (profesor genérico en Lampa) y se re-verificó Quinta Normal; las demás consultas devolvieron ruido (calidad, construcción). Laborum (5 consultas) sin avisos válidos: único resultado de historia es de Concepción y vencido. Computrabajo: avisos de Director y Jefe UTP en Santiago Centro y UTP en La Reina descartados por no identificar establecimiento ni sostenedor; reemplazo de historia de primer ciclo en Cerrillos descartado por nivel (1° a 4° básico) y antigüedad de más de 30 días. Chiletrabajos: 3884360 y 3930181 abren y siguen vigentes; avisos de profesores todas las asignaturas (3931568) y encargado de convivencia en Lampa (3913984) descartados por establecimiento anónimo; 3888117, 3871568, 3861064 expirados. Empleos Públicos: portal cargó pero la portada solo muestra convocatorias genéricas, sin cargos escolares; no se aplicó buscador. Búsquedas en la nube (6 consultas) solo devolvieron enlaces ya revisados de Chiletrabajos o PDFs sin relación; Indeed y Trabajando no se probaron. Sitios de SLEP y redes de colegios no se revisaron por tiempo."
+    },
     {
       "date": "2026-12-02",
       "found": 13,
