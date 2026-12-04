@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-03 07:22",
+  "updated": "2026-12-04 07:20",
   "runs": [
+    {
+      "date": "2026-12-04",
+      "found": 11,
+      "new": 0,
+      "closed": 2,
+      "note": "Navegador: Claude in Chrome (un solo navegador conectado; todo funcionó). Datos base descargados con curl del sitio publicado y GitHub para data.json y merge.py. Directores para Chile (convocatorias.aspx) funcionó: 77 abiertas, ninguna nueva en Metropolitana, Valparaíso ni O'Higgins; Cartagena ya no figura (plazo 03-12) y se cierra; Chorombo Bajo vence hoy 04-12 23:59. Chiletrabajos: 3884360 y 3930181 abren y siguen vigentes; 3936528 (historia 40 h, La Florida) descartada por sostenedor genérico sin nombre; 3891577 expirada y sin relación. LinkedIn (geoId 104621616, 5 consultas: director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia) funcionó pero devolvió ruido o cargos fuera de alcance (preuniversitario, universidades, inspector de patio, programas sociales); ficha de Lampa dice 'Not currently accepting applications' y se cierra; Quinta Normal sigue publicada. Laborum (director de colegio: 0; profesor de historia: 1 aviso de Concepción, fuera de región y vencido). Empleos Públicos: portada sin cargos escolares, no se aplicó buscador. Nube: 3 búsquedas estándar sin avisos nuevos verificables; aviso de Escuelas Pías (profesor de historia, 24-11) visto solo como relacionado, no se pudo abrir la ficha, no incorporado. Computrabajo, Indeed, sitios de SLEP y redes de colegios no se revisaron."
+    },
     {
       "date": "2026-12-03",
       "found": 13,
