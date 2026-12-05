@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-04 07:20",
+  "updated": "2026-12-05 07:20",
   "runs": [
+    {
+      "date": "2026-12-05",
+      "found": 11,
+      "new": 1,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (un navegador conectado; funcionó todo). Datos base por curl del sitio publicado (el conector de GitHub entregó solo data.json). Directores para Chile (convocatorias.aspx) funcionó: 76 abiertas, sin nuevas en las tres regiones; Escuela Chorombo Bajo ya no figura (plazo 04-12) y se cierra. Se abrieron fichas vigentes: Chiletrabajos 3884360 y 3930181 (siguen activas), LinkedIn 4495554108 (activa). Las demás 7 ofertas vigentes se confirman en el listado de Directores para Chile. LinkedIn (geoId 104621616, 6 consultas: director colegio, jefe UTP, inspector general colegio, profesor historia, encargado convivencia escolar, coordinador académico colegio): solo ruido universitario, social o de otras industrias; cabecera Chile correcta. Empleos Públicos: portada sin cargos escolares. Laborum: inspector general 0, jefe UTP sin carga. Computrabajo (trabajo-de-jefe-de-utp): extracción de enlaces funcionó; Jefe UTP Santiago Centro y Director de Colegio (RM) descartados por empleador anónimo ('Importante empresa del sector'/'Colegio'), La Reina ídem y su URL devolvió 400. Nube: 6 búsquedas estándar (concurso director, jefe UTP SLEP, inspector general, profesor historia, convivencia Valparaíso/Rancagua, coordinador académico); abierta en Chiletrabajos la ficha 3904553 (reemplazo Historia San Miguel, nueva); descartadas 3931568 (todas las asignaturas, colegio sin nombre), 3930796 (expirada), 3908272 (matemáticas), 3898801 (preuniversitario). Sin revisar: Indeed, sitios de SLEP y redes de colegios. Retiradas por regla de vencimiento (1): slep-santa-corina-director-a-de-establecimiento-6-concursos-abiertos-maipu-y-cerrillos."
+    },
     {
       "date": "2026-12-04",
       "found": 11,
