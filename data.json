@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-04 07:20",
+  "updated": "2026-12-05 07:20",
   "profile": "Profesor de Historia, Geografía y Ciencias Sociales y Licenciado en Educación (PUCV), Magíster en Liderazgo y Gestión de Organizaciones Escolares (PUCV, 2023) y Diplomado en Liderazgo en Aprendizaje Profundo (U. de Chile). Más de 15 años de docencia de 5° básico a 4° medio en establecimientos públicos, subvencionados y particulares, con experiencia como jefe de departamento, coordinador de formación ciudadana en equipo de convivencia, profesor jefe y representante docente ante el consejo escolar. Reside en Santiago.",
   "jobs": [
+    {
+      "id": "colegio-los-angeles-de-santiago-corporacion-educacional-san-miguel-profesor-a-de-reemplazo-historia-40-horas-san-miguel",
+      "title": "Profesor/a de reemplazo Historia (40 horas)",
+      "company": "Colegio Los Ángeles de Santiago (corporación educacional), San Miguel",
+      "location": "San Miguel",
+      "region": "Metropolitana",
+      "sector": "docencia",
+      "dependencia": "subvencionado",
+      "salary": "1150000 (campo del portal)",
+      "source": "Chiletrabajos",
+      "url": "https://www.chiletrabajos.cl/trabajo/profesor-a-de-reemplazo-historia-40-horas-3904553",
+      "published_date": "2026-09-25",
+      "deadline": "2026-12-09",
+      "tramo_minimo": null,
+      "note": "Reemplazo por licencia médica, duración incierta (mientras dure la ausencia del titular), inicio inmediato. Jornada de 40 horas: Historia, Geografía y Ciencias Sociales de 5° a 8° básico y I° y II° medio, Educación Ciudadana en III° y IV° medio, electivo Economía y Sociedad y un bloque de Orientación. Pide título de Profesor/a de Historia, certificado de antecedentes e inhabilidades. Plazo de la fuente: expira 09-12-2026. No consta tramo mínimo.",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "new"
+    },
     {
       "id": "colegio-san-jose-de-lampa-fundacion-astoreca-profesor-a-asignatura-no-especificada-lampa",
       "title": "Profesor/a (asignatura no especificada)",
@@ -38,7 +57,7 @@
       "tramo_minimo": null,
       "note": "Convocatoria general para el año escolar 2027 dirigida a profesores de todas las asignaturas, no específica de Historia: confirmar si hay horas en el área. Colegio particular subvencionado adscrito a Carrera Docente, en Quinta Normal. Postulación por correo con currículum; sin horas ni contrato informados. La publicación figura a nombre de la municipalidad, aunque el texto describe un colegio subvencionado: requisito por confirmar. No consta tramo mínimo.",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
     },
     {
@@ -77,7 +96,7 @@
       "tramo_minimo": null,
       "note": "Cargo de ascenso. Jornada completa, contrato indefinido. Pide título docente, experiencia comprobable en cargos directivos, dominio de políticas públicas educacionales y Magíster en Currículum y Evaluación: requisito por confirmar (su magíster es en Liderazgo y Gestión). Exige informar tramo vigente y bienios de Carrera Docente y pretensión de renta. Viña del Mar exige traslado diario o cambio de residencia. Advertencia: las bases fijan postulación del 17-08 al 13-09, pero el portal mantiene el aviso activo hasta el 04-01-2027; confirmar con el colegio si sigue abierto.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
     },
     {
@@ -96,28 +115,8 @@
       "tramo_minimo": null,
       "note": "Concursos para Escuela Básica República de México (bases abiertas: 44 horas, jornada escolar completa), Escuela República del Ecuador, Escuela República de Alemania, Liceo República de Brasil, Escuela Reyes Católicos, Escuela Hogar de Menores y Escuela Centro de Capacitación Laboral. El enlace lleva a las bases de la primera; las demás se ubican por SLE en el portal. Postulación virtual. Fecha de inicio de postulación tomada del portal. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
-    },
-    {
-      "id": "slep-santa-corina-director-a-de-establecimiento-6-concursos-abiertos-maipu-y-cerrillos",
-      "title": "Director/a de establecimiento (6 concursos abiertos)",
-      "company": "SLEP Santa Corina",
-      "location": "Maipú y Cerrillos",
-      "region": "Metropolitana",
-      "sector": "directivo",
-      "dependencia": "publico",
-      "salary": null,
-      "source": "Directores para Chile",
-      "url": "https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx",
-      "published_date": "2026-10-16",
-      "deadline": "2026-11-27",
-      "tramo_minimo": null,
-      "note": "Escuelas y liceos del SLEP: Liceo Maipú de las Artes y la Tecnología, Escuela Presidente Riesco Errázuriz, Liceo Santiago Bueras y Avaria, Escuela Víctor Jara, Escuela Carlos Condell de la Haza y Escuela Cerrillos. Postulación virtual. Plazo vence el 27-11-2026. Comunas inferidas de los nombres de los establecimientos; filtrar por Comuna/SLE en el portal. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-27",
-      "status": "closed",
-      "closed_date": "2026-11-28"
     },
     {
       "id": "slep-los-libertadores-director-a-de-establecimiento-6-concursos-abiertos-slep-los-libertadores",
@@ -155,7 +154,7 @@
       "tramo_minimo": null,
       "note": "Colegio San Francisco del Alba y Liceo Simón Bolívar. Postulación presencial o con envío de antecedentes, según el portal. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
     },
     {
@@ -174,7 +173,7 @@
       "tramo_minimo": null,
       "note": "Concurso municipal para el Colegio Antártica Chilena. Postulación presencial o con envío de antecedentes, según el portal. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
     },
     {
@@ -193,7 +192,7 @@
       "tramo_minimo": null,
       "note": "Comuna rural del poniente de la Región Metropolitana; puede exigir traslado diario largo. Postulación presencial. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
     },
     {
@@ -213,7 +212,8 @@
       "note": "Escuela rural; puede exigir traslado diario largo. Postulación presencial. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-04",
-      "status": "active"
+      "status": "closed",
+      "closed_date": "2026-12-05"
     },
     {
       "id": "slep-marga-marga-director-a-de-establecimiento-6-concursos-abiertos-marga-marga",
@@ -231,7 +231,7 @@
       "tramo_minimo": null,
       "note": "Escuelas Diego Barros Arana, Diego Portales, Manuel Montt, Juan Bautista Alberti, Atenas y Darío Salas. Exige traslado diario o cambio de residencia desde Santiago. Postulación presencial o con envío de antecedentes. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
     },
     {
@@ -270,7 +270,7 @@
       "tramo_minimo": null,
       "note": "Liceo Municipal Juan Pablo II, Escuela La Dehesa, Escuela La Tuna, Complejo Educacional Chimbarongo, Instituto Comercial Alberto Valenzuela Llanos de San Fernando y una escuela municipal sin nombre en el listado. Exige traslado diario o cambio de residencia. Postulación presencial o con envío de antecedentes. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
     },
     {
@@ -289,7 +289,7 @@
       "tramo_minimo": null,
       "note": "Escuela Municipal Zúñiga y Escuela El Libertador. Exige traslado diario o cambio de residencia. Aviso marcado 'sin convenio' en el portal: ver bases. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
     },
     {
@@ -348,7 +348,7 @@
       "tramo_minimo": null,
       "note": "Cargo de ascenso (función equivalente a UTP: currículo, acompañamiento docente, PME). Jornada completa de 44 horas, contrato a plazo fijo y luego indefinido, inicio 1 de marzo de 2027. Pide título de más de 8 semestres, mínimo 3 años de docencia de aula y experiencia en coordinación de equipos educativos. Talagante exige traslado diario desde Santiago. Dependencia inferida de la corporación (SNA Educa), no declarada en el aviso. Plazo de la fuente: expira 25-01-2027.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active"
     }
   ]
