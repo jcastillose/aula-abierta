@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-06 07:20",
+  "updated": "2026-12-06 12:11",
   "runs": [
+    {
+      "date": "2026-12-06",
+      "found": 11,
+      "new": 0,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (pestañas propias, cerradas al terminar); no hizo falta Chrome externo de respaldo ni el navegador integrado. Estado leído desde GitHub (data.json, runs.json, merge.py); datos base cargados por curl del sitio publicado. Re-verificadas las 11 vigentes: Directores para Chile (convocatorias.aspx, 76 abiertas) confirma SLEP Santiago Centro, Las Condes, Vitacura, María Pinto (liceo), SLEP Marga Marga, SLEP Colchagua y San Vicente; sin concursos nuevos en las tres regiones (solo Escuela de Ed. Diferencial Lo Barnechea, descartada). Fichas abiertas y vigentes: Chiletrabajos 3904553 (vence 09-12), 3884360, 3930181 y LinkedIn 4495554108. LinkedIn (geoId 104621616, cabecera Chile, sin filtros extra): director colegio, inspector general colegio, profesor historia y jefe UTP devolvieron solo ruido (universidades, preuniversitario, fundaciones de programas sociales, otras industrias); convivencia escolar y coordinador académico no se consultaron en LinkedIn. Laborum: director-de-colegio sin resultados; profesor-de-historia solo un aviso de Concepción (fuera de región). Empleos Públicos: portada solo con cargos de salud, sin cargos escolares. Chiletrabajos 3890280 (equipo directivo Colegio Maipú) figura expirado. Nube: 3 búsquedas estándar (jefe UTP/inspector general/convivencia, profesor historia RM, concursos de director SLEP) que devolvieron solo avisos ya conocidos, expirados o fuera de perfil; no se alcanzaron las 6 consultas pedidas. Sin revisar: Computrabajo, Indeed, sitios de SLEP y redes de colegios."
+    },
     {
       "date": "2026-12-06",
       "found": 11,
