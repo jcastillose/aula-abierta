@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-05 07:20",
+  "updated": "2026-12-06 07:20",
   "runs": [
+    {
+      "date": "2026-12-06",
+      "found": 11,
+      "new": 0,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña propia, cerrada al terminar); respaldo de Chrome externo no necesario. Datos base por curl del sitio publicado (el conector de GitHub entregó data.json, merge.py y runs.json en texto, pero se usó el sitio para cargarlos al contenedor). Re-verificadas las 11 vigentes: Directores para Chile (convocatorias.aspx, 76 abiertas) confirma SLEP Santiago Centro, Las Condes, Vitacura, María Pinto (liceo), SLEP Marga Marga, SLEP Colchagua y San Vicente; sin concursos nuevos en las tres regiones (solo Escuela de Ed. Diferencial Lo Barnechea, descartada por educación diferencial). Fichas abiertas: Chiletrabajos 3904553 (expira 09-12), 3884360 (expira 04-01-2027), 3930181 (expira 25-01-2027) y LinkedIn 4495554108, todas vigentes. LinkedIn (geoId 104621616, cabecera Chile, sin filtros extra): director colegio, profesor historia, jefe UTP y encargado convivencia escolar devolvieron solo ruido (universidades, preuniversitario, programas sociales de fundaciones, otras industrias); inspector general y coordinador académico no se consultaron en LinkedIn. Empleos Públicos: portada solo con cargos de salud, sin cargos escolares. Chiletrabajos: las rutas /buscar/ y /ofertas-trabajo/educacion-y-psicopedagogia devuelven 404; la búsqueda ?2= no filtra. Nube: 6 búsquedas estándar (jefe UTP, inspector general, profesor historia, convivencia escolar, concurso jefe UTP SLEP, coordinador académico). Abierta la ficha 3936528 (profesor Historia 40 h, La Florida): descartada por empleador anónimo ('Corporación de educación', colegio sin nombre); 3861064 (jefe depto Humanidades, Providencia) expirada; Mundoprofes y avisos 'todas las asignaturas' de colegios sin nombre descartados. Escuelas Pías (profesor/a Historia, 24-11) apareció como relacionada pero no se halló su ficha. Sin revisar: Laborum, Computrabajo, Indeed, sitios de SLEP y redes de colegios. Retiradas por regla de vencimiento (3): colegio-maipu-director-a-convocatoria-equipo-directivo-2027-santiago, colegio-maipu-encargado-a-de-convivencia-escolar-convocatoria-equipo-directivo-2027-santiago, colegio-maipu-jefe-a-utp-convocatoria-equipo-directivo-2027-santiago."
+    },
     {
       "date": "2026-12-05",
       "found": 11,
