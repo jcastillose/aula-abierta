@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-06 12:11",
+  "updated": "2026-12-07 07:21",
   "runs": [
+    {
+      "date": "2026-12-07",
+      "found": 11,
+      "new": 0,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin necesidad de abrir Chrome). Estado leído por conector de GitHub; copias de trabajo bajadas desde el sitio publicado. Re-verificadas 11 ofertas vigentes: fichas abiertas de Chiletrabajos (reemplazo Historia San Miguel, Claudio Matte, Jefe/a Docente Talagante) y LinkedIn (Quinta Normal); los 7 concursos de directores siguen listados en Directores para Chile (https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx, 76 convocatorias abiertas en total). Fuentes nuevas: LinkedIn con geoId 104621616 (6 consultas: director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia, coordinador académico colegio) sin avisos escolares pertinentes en las tres regiones (resultados de otros rubros, universidades o fundaciones de programas sociales). Laborum (empleos-busqueda-director-de-colegio.html) sin resultados. Empleos Públicos: portada sin convocatorias de educación del alcance. Chiletrabajos: la ruta /ofertas?2=<consulta> devuelve página no encontrada; funcionan las fichas /trabajo/<id> halladas por búsqueda web. Computrabajo, Trabajando e Indeed no revisados por tiempo. Nube: 6 consultas web. Descartes: Profesor Historia 40 h La Florida (corporación de educación sin nombre de establecimiento), Director/a Rancagua (publicador confidencial y exige 3 años de liderazgo), Director/a media particular subvencionado Valparaíso (sin establecimiento identificable, exige 3 a 5 años en cargos directivos), Profesores todas las asignaturas 2027 de Santiago (sin establecimiento), Convocatoria Docentes 2027 Valparaíso (expirada), Cargo Directivo Maipú, Jefe/a Depto Humanidades y Jefe/a UTP Curicó (expirados), relator OTEC de inspectoría (capacitación, no cargo escolar), Lo Barnechea Escuela de Educación Diferencial (educación especial). Plazo próximo: reemplazo Historia San Miguel vence el 2026-12-09."
+    },
     {
       "date": "2026-12-06",
       "found": 11,
