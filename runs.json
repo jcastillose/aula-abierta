@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07 07:21",
+  "updated": "2026-12-08 07:20",
   "runs": [
+    {
+      "date": "2026-12-08",
+      "found": 12,
+      "new": 1,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin necesidad de respaldo). Re-verificadas las 11 ofertas vigentes: Directores para Chile (Santiago Centro, Las Condes, Vitacura, María Pinto Liceo, Marga Marga, Colchagua, San Vicente) siguen abiertas en convocatorias.aspx; Chiletrabajos (reemplazo Historia San Miguel, expira 09-12; Subdirector Claudio Matte, expira 04-01-2027; Jefe Docente SNA Educa Talagante) y LinkedIn (Planta Docente 2027 Quinta Normal) abren y siguen vigentes. Nueva: SLEP Barrancas (5 concursos de director, Directores para Chile). Descartadas: Escuela de Educación Diferencial Lo Barnechea (educación especial); concursos de Director en otras regiones; Chiletrabajos 3914109 (Director en Quilicura: exige 3 años como director); 3888896 (Director en Valparaíso: sin establecimiento identificable, requisito de años en plantilla); 3931568 (profesores todas las asignaturas, sector sur de Santiago, sin establecimiento identificable); 3936528 (Historia 40 horas La Florida, contrato a 1 año, sostenedor sin nombre); 3890280 (expirado). Fuentes: Directores para Chile funcionó (https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx, 78 convocatorias abiertas). LinkedIn con geoId=104621616 y f_TPR=r604800 cargó (redirige a search-results conservando filtros) pero las seis consultas (director colegio, inspector general, jefe UTP, encargado convivencia escolar, coordinador académico colegio, profesor historia) no dieron cargos escolares en las tres regiones. Laborum: director-de-colegio devolvió 'No encontramos lo que estás buscando' y profesor-de-historia no entregó texto. Empleos Públicos: la URL /pub/avisosvigentes/avisosvigentes.aspx redirige a la portada, que solo mostró un aviso ajeno a educación; no se pudo listar convocatorias educativas. Chiletrabajos: la URL de búsqueda encuentra-un-empleo.html?2=colegio devolvió 'página no encontrada'; se llegó a las fichas desde WebSearch. Computrabajo, Trabajando e Indeed no se revisaron. Nube: 6 consultas WebSearch (inspector general, jefe UTP, encargado convivencia, profesor historia, concursos SLEP, director subvencionado), útiles solo como pista de fichas Chiletrabajos. Estado base leído con curl desde raw.githubusercontent.com (el conector de GitHub entregó data.json y merge.py pero runs.json excedió el tamaño)."
+    },
     {
       "date": "2026-12-07",
       "found": 11,
