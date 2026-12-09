@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-08 07:20",
+  "updated": "2026-12-09 07:20",
   "runs": [
+    {
+      "date": "2026-12-09",
+      "found": 12,
+      "new": 0,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin necesidad de respaldo). Re-verificadas las 11 ofertas vigentes: Directores para Chile (convocatorias.aspx, 81 convocatorias abiertas) sigue listando Barrancas, Santiago Centro, Las Condes, Vitacura, Liceo de María Pinto, Marga Marga, Colchagua y San Vicente con los mismos plazos; Chiletrabajos (reemplazo Historia San Miguel, expira 09-12-2026; Subdirector Claudio Matte, expira 04-01-2027; Jefe Docente SNA Educa Talagante, expira 25-01-2027) y LinkedIn (Planta Docente 2027 Quinta Normal) abren y siguen vigentes. Sin ofertas nuevas válidas. Descartadas: Chiletrabajos 3913984 (encargado de convivencia en colegio subvencionado de Lampa, sin establecimiento identificable); 3908272 (coordinador de Matemáticas, otra asignatura); 3930796 (convocatoria genérica de docentes en Valparaíso, expirada y sin establecimiento); 3861064 y 3888117 (expirados); 3889027 (Curicó, expirado y fuera de región); Directores para Chile: Escuela de Educación Diferencial Lo Barnechea (educación especial) y concursos de otras regiones; LinkedIn: solo cargos universitarios, preuniversitarios o fuera de las tres regiones. Fuentes: Directores para Chile funcionó. LinkedIn (geoId=104621616, f_TPR=r604800) cargó y redirige a search-results conservando filtros; cuatro consultas revisadas (director colegio, inspector general colegio, profesor historia; la ficha de Quinta Normal abrió directa) sin cargos escolares en las tres regiones; jefe UTP, encargado convivencia y coordinador académico no se revisaron en LinkedIn. Empleos Públicos (empleospublicos.cl): la búsqueda por cargo 'director' funciona pero solo trae cargos de salud, justicia y otros organismos, sin convocatorias educativas; no se pudo filtrar por educación. Chiletrabajos: fichas abren por ID directo. Laborum, Computrabajo, Indeed, Trabajando y sitios de SLEP no se revisaron. Nube: 6 consultas WebSearch (jefe UTP SLEP, inspector general, encargado convivencia, profesor historia, concursos director Valparaíso/O'Higgins, coordinador académico/subdirector) que solo sirvieron como pista de fichas Chiletrabajos; los resultados de WebSearch no traen texto. Estado base leído con curl desde GitHub Pages (el conector de GitHub entregó data.json y merge.py, pero runs.json excedió el tamaño)."
+    },
     {
       "date": "2026-12-08",
       "found": 12,
