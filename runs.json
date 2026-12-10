@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-09 07:20",
+  "updated": "2026-12-10 07:22",
   "runs": [
+    {
+      "date": "2026-12-10",
+      "found": 14,
+      "new": 3,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (una pestaña, sin necesidad de respaldo). Estado leído desde GitHub (conector) y copias de Pages. Re-verificadas 12 ofertas vigentes: Directores para Chile (convocatorias.aspx, 81 abiertas) sigue listando Barrancas, Santiago Centro, Las Condes, Vitacura, Liceo de María Pinto, Marga Marga, Colchagua y San Vicente con los mismos plazos; Chiletrabajos (Subdirector Claudio Matte expira 04-01-2027; Jefe Docente SNA Educa expira 25-01-2027) y LinkedIn (Planta Docente Quinta Normal) abren y siguen vigentes. Cerrada: reemplazo Historia de San Miguel (Chiletrabajos declara el aviso expirado). Nuevas: Escuelas Pías (Historia), Rocket College Macul (Historia media y básica), halladas por Chiletrabajos en avisos relacionados. Descartadas: Chiletrabajos 3936528 (Historia 40 h en La Florida, 'corporación de educación' sin establecimiento ni sostenedor identificable); 3931568 (todas las asignaturas, colegio sin nombre); 3921474 (relator de OTEC); 3890280 (cargo directivo en Maipú, expirado); Mundoprofes (agencia de reclutamiento); Computrabajo 'Se buscan docentes' Colegio Don Orione (genérico, más de 30 días); Pozo Almonte (Tarapacá); Directores para Chile: Hualpén y otras regiones, Escuela Diferencial Lo Barnechea (educación especial). Fuentes: Directores para Chile funcionó (/pub/convocatorias/convocatorias.aspx). LinkedIn (geoId=104621616, f_TPR=r604800) cargó y redirige a search-results; se revisaron 5 consultas (director colegio, inspector general, convivencia escolar, jefe UTP, profesor historia) sin cargos escolares en las tres regiones; coordinador académico no se revisó en LinkedIn. Computrabajo (inspector general, profesor de historia) funcionó pero sin ofertas pertinentes. Laborum jefe-de-utp devolvió 0 resultados. Empleos Públicos: la portada cargó pero no se revisaron convocatorias de educación en esta ejecución. Chiletrabajos: fichas por URL directa abren bien. WebSearch estándar: 6 consultas (concursos UTP y director, inspector general, profesor Historia, coordinador académico, Indeed) devolvieron sobre todo Chiletrabajos, Jooble, Diario Oficial y Servicio Civil; Indeed no se abrió. Fichas abiertas: Chiletrabajos 10, LinkedIn 1 más 5 listados, Computrabajo 2 listados. Retiradas por regla de vencimiento (1): slep-los-libertadores-director-a-de-establecimiento-6-concursos-abiertos-slep-los-libertadores."
+    },
     {
       "date": "2026-12-09",
       "found": 12,
