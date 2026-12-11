@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-10 07:22",
+  "updated": "2026-12-11 07:21",
   "profile": "Profesor de Historia, Geografía y Ciencias Sociales y Licenciado en Educación (PUCV), Magíster en Liderazgo y Gestión de Organizaciones Escolares (PUCV, 2023) y Diplomado en Liderazgo en Aprendizaje Profundo (U. de Chile). Más de 15 años de docencia de 5° básico a 4° medio en establecimientos públicos, subvencionados y particulares, con experiencia como jefe de departamento, coordinador de formación ciudadana en equipo de convivencia, profesor jefe y representante docente ante el consejo escolar. Reside en Santiago.",
   "jobs": [
+    {
+      "id": "colegio-confesional-de-quilpue-inspector-a-general-quilpue",
+      "title": "Inspector/a General",
+      "company": "Colegio Confesional de Quilpué",
+      "location": "Quilpué",
+      "region": "Valparaíso",
+      "sector": "inspectoria-convivencia",
+      "dependencia": "subvencionado",
+      "salary": "1900000 (campo del portal)",
+      "source": "Chiletrabajos",
+      "url": "https://www.chiletrabajos.cl/trabajo/inspector-general-3944599",
+      "published_date": "2026-12-05",
+      "deadline": "2027-02-18",
+      "tramo_minimo": null,
+      "note": "Cargo de ascenso (no ha ejercido como inspector general). Establecimiento particular subvencionado de orientación católica; el aviso no indica el nombre del colegio: requisito por confirmar. Año escolar 2027, jornada completa, contrato a plazo fijo. Pide formación profesional en educación y experiencia en inspectoría general, coordinación de equipos o gestión escolar (requisito por confirmar: su experiencia es en coordinación, no en inspectoría general). Quilpué exige traslado diario o cambio de residencia. No consta tramo mínimo.",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "new"
+    },
+    {
+      "id": "colegio-el-roble-jefe-a-de-utp-santo-domingo",
+      "title": "Jefe/a de UTP",
+      "company": "Colegio El Roble",
+      "location": "Santo Domingo",
+      "region": "Valparaíso",
+      "sector": "tecnico-pedagogico",
+      "dependencia": null,
+      "salary": "De acuerdo al mercado (texto del aviso)",
+      "source": "Chiletrabajos",
+      "url": "https://www.chiletrabajos.cl/trabajo/buscamos-jefe-de-utp-unidad-t-cnico-pedag-gica-3941982",
+      "published_date": "2026-12-01",
+      "deadline": "2027-02-14",
+      "tramo_minimo": null,
+      "note": "Cargo de ascenso (no ha ejercido como jefe de UTP). Proceso de selección 2027, jornada completa, contrato a plazo fijo y luego indefinido. Pide título de Profesor/a, experiencia docente y en liderazgo, coordinación o acompañamiento pedagógico (su perfil de jefe de departamento y coordinador calza, años exigidos no informados: requisito por confirmar). Colegio en Ruta 66 km 4,5, Santo Domingo (provincia de San Antonio): exige traslado diario o cambio de residencia desde Santiago. No consta tramo mínimo.",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "new"
+    },
+    {
+      "id": "corporacion-educacional-cristiana-jerusalen-profesor-a-de-historia-geografia-y-ciencias-sociales-ensenanza-media-lampa",
+      "title": "Profesor/a de Historia, Geografía y Ciencias Sociales (Enseñanza Media)",
+      "company": "Corporación Educacional Cristiana Jerusalén",
+      "location": "Lampa",
+      "region": "Metropolitana",
+      "sector": "docencia",
+      "dependencia": null,
+      "salary": null,
+      "source": "Chiletrabajos",
+      "url": "https://www.chiletrabajos.cl/trabajo/profesor-ed-media-menci-n-historia-3941117",
+      "published_date": "2026-11-30",
+      "deadline": "2027-02-13",
+      "tramo_minimo": null,
+      "note": "Año escolar 2027, jornada completa, contrato a plazo fijo; horas exactas no informadas. Pide título de Profesor/a de Historia, Geografía y Ciencias Sociales y experiencia en Enseñanza Media. Lugar de trabajo en Lampa: exige traslado diario desde Santiago. Dependencia no declarada en el aviso. No consta tramo mínimo.",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "new"
+    },
     {
       "id": "escuelas-pias-de-chile-colegios-de-santiago-profesor-a-historia-santiago",
       "title": "Profesor/a Historia",
@@ -18,8 +75,8 @@
       "tramo_minimo": null,
       "note": "Contrato a plazo fijo, part-time o full-time según horas (no informadas). Orden religiosa con colegios en Santiago; el aviso no indica el colegio ni la comuna exacta: requisito por confirmar. Pide Profesor/a de Historia, inglés deseable (no excluyente), clase de prueba en el proceso. Postulación por correo. No consta tramo mínimo.",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "status": "new"
+      "last_seen": "2026-12-11",
+      "status": "active"
     },
     {
       "id": "polivalente-rocket-college-profesor-a-media-historia-macul",
@@ -37,8 +94,8 @@
       "tramo_minimo": null,
       "note": "Colegio en Carrera Docente en Macul; profesor/a de Historia de enseñanza media para 2027, jornada completa, contrato a plazo fijo. Horas exactas no informadas. Aviso breve sin más requisitos. No consta tramo mínimo.",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "status": "new"
+      "last_seen": "2026-12-11",
+      "status": "active"
     },
     {
       "id": "polivalente-rocket-college-profesor-a-historia-basica-macul",
@@ -56,8 +113,8 @@
       "tramo_minimo": null,
       "note": "Colegio en Carrera Docente en Macul; docente de Historia y Geografía de enseñanza básica para 2027, jornada completa, contrato a plazo fijo. Horas exactas no informadas. No consta tramo mínimo.",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "status": "new"
+      "last_seen": "2026-12-11",
+      "status": "active"
     },
     {
       "id": "slep-barrancas-director-a-de-establecimiento-5-concursos-abiertos-barrancas",
@@ -75,7 +132,7 @@
       "tramo_minimo": null,
       "note": "Escuela Antilhue de Pudahuel, Escuela Poeta Pablo Neruda, Liceo Monseñor Enrique Alvear, Escuela Doctor Treviso Girardi Tonelli y Liceo Polivalente Los Héroes de la Concepción. Postulación presencial. Inicio de postulación 07-12 (Liceo Los Héroes) y 08-12 (las demás); plazo 21-01-2027 para el Liceo Los Héroes y 22-01-2027 para las otras cuatro (se registra el más próximo). Servicio Local del poniente de la RM (Pudahuel y comunas vecinas); comuna exacta de cada establecimiento no verificada. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se leyeron en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     },
     {
@@ -134,7 +191,7 @@
       "tramo_minimo": null,
       "note": "Convocatoria general para el año escolar 2027 dirigida a profesores de todas las asignaturas, no específica de Historia: confirmar si hay horas en el área. Colegio particular subvencionado adscrito a Carrera Docente, en Quinta Normal. Postulación por correo con currículum; sin horas ni contrato informados. La publicación figura a nombre de la municipalidad, aunque el texto describe un colegio subvencionado: requisito por confirmar. No consta tramo mínimo.",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     },
     {
@@ -153,7 +210,7 @@
       "tramo_minimo": null,
       "note": "Cargo de ascenso. Jornada completa, contrato indefinido. Pide título docente, experiencia comprobable en cargos directivos, dominio de políticas públicas educacionales y Magíster en Currículum y Evaluación: requisito por confirmar (su magíster es en Liderazgo y Gestión). Exige informar tramo vigente y bienios de Carrera Docente y pretensión de renta. Viña del Mar exige traslado diario o cambio de residencia. Advertencia: las bases fijan postulación del 17-08 al 13-09, pero el portal mantiene el aviso activo hasta el 04-01-2027; confirmar con el colegio si sigue abierto.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     },
     {
@@ -172,7 +229,7 @@
       "tramo_minimo": null,
       "note": "Concursos para Escuela Básica República de México (bases abiertas: 44 horas, jornada escolar completa), Escuela República del Ecuador, Escuela República de Alemania, Liceo República de Brasil, Escuela Reyes Católicos, Escuela Hogar de Menores y Escuela Centro de Capacitación Laboral. El enlace lleva a las bases de la primera; las demás se ubican por SLE en el portal. Postulación virtual. Fecha de inicio de postulación tomada del portal. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     },
     {
@@ -191,7 +248,7 @@
       "tramo_minimo": null,
       "note": "Colegio San Francisco del Alba y Liceo Simón Bolívar. Postulación presencial o con envío de antecedentes, según el portal. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     },
     {
@@ -210,7 +267,7 @@
       "tramo_minimo": null,
       "note": "Concurso municipal para el Colegio Antártica Chilena. Postulación presencial o con envío de antecedentes, según el portal. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     },
     {
@@ -229,7 +286,7 @@
       "tramo_minimo": null,
       "note": "Comuna rural del poniente de la Región Metropolitana; puede exigir traslado diario largo. Postulación presencial. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     },
     {
@@ -268,28 +325,8 @@
       "tramo_minimo": null,
       "note": "Escuelas Diego Barros Arana, Diego Portales, Manuel Montt, Juan Bautista Alberti, Atenas y Darío Salas. Exige traslado diario o cambio de residencia desde Santiago. Postulación presencial o con envío de antecedentes. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
-    },
-    {
-      "id": "municipalidad-de-cartagena-director-a-escuela-carmen-romero-aguirre-cartagena",
-      "title": "Director/a Escuela Carmen Romero Aguirre",
-      "company": "Municipalidad de Cartagena",
-      "location": "Cartagena",
-      "region": "Valparaíso",
-      "sector": "directivo",
-      "dependencia": "publico",
-      "salary": null,
-      "source": "Directores para Chile",
-      "url": "https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx",
-      "published_date": "2026-10-21",
-      "deadline": "2026-12-03",
-      "tramo_minimo": null,
-      "note": "Exige traslado diario o cambio de residencia desde Santiago. Plazo vence el 03-12-2026. Postulación presencial o con envío de antecedentes. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-03",
-      "status": "closed",
-      "closed_date": "2026-12-04"
     },
     {
       "id": "slep-colchagua-director-a-de-establecimiento-6-concursos-abiertos-colchagua",
@@ -307,7 +344,7 @@
       "tramo_minimo": null,
       "note": "Liceo Municipal Juan Pablo II, Escuela La Dehesa, Escuela La Tuna, Complejo Educacional Chimbarongo, Instituto Comercial Alberto Valenzuela Llanos de San Fernando y una escuela municipal sin nombre en el listado. Exige traslado diario o cambio de residencia. Postulación presencial o con envío de antecedentes. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     },
     {
@@ -326,7 +363,7 @@
       "tramo_minimo": null,
       "note": "Escuela Municipal Zúñiga y Escuela El Libertador. Exige traslado diario o cambio de residencia. Aviso marcado 'sin convenio' en el portal: ver bases. Cargo de ascenso (no ha ejercido como director). Requisitos legales de la ley de concursos de directores (título, años de experiencia docente y perfeccionamiento): requisito por confirmar en las bases, que no se pudieron leer completas en esta ejecución. No consta tramo mínimo.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     },
     {
@@ -345,7 +382,7 @@
       "tramo_minimo": null,
       "note": "Cargo de ascenso (función equivalente a UTP: currículo, acompañamiento docente, PME). Jornada completa de 44 horas, contrato a plazo fijo y luego indefinido, inicio 1 de marzo de 2027. Pide título de más de 8 semestres, mínimo 3 años de docencia de aula y experiencia en coordinación de equipos educativos. Talagante exige traslado diario desde Santiago. Dependencia inferida de la corporación (SNA Educa), no declarada en el aviso. Plazo de la fuente: expira 25-01-2027.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "status": "active"
     }
   ]
