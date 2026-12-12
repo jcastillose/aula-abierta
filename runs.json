@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-11 07:21",
+  "updated": "2026-12-12 07:22",
   "runs": [
+    {
+      "date": "2026-12-12",
+      "found": 22,
+      "new": 5,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (se eligió el primer navegador conectado). Re-verificadas 17 de 17 ofertas vigentes: 8 fichas de Chiletrabajos abren y siguen vigentes, 8 concursos de Directores para Chile figuran abiertos en el listado (81 convocatorias, sin cambios de plazo) y 1 ficha de LinkedIn abre. Claudio Matte: el portal fija ahora vencimiento 04-01-2027 (se actualizó el plazo). Fuentes con resultado: Directores para Chile (convocatorias.aspx), Chiletrabajos (encuentra-un-empleo?2=<consulta>, consultas director colegio, convivencia escolar, utp, profesor historia, inspector general), LinkedIn Jobs con geoId (sin hallazgos educativos nuevos en las 6 consultas; muchos resultados aproximados fuera de rubro), WebSearch en nube (3 consultas, sin fichas nuevas verificables). Empleos Públicos carga por JS: búsqueda 'director establecimiento educacional' sin resultados y 'profesor' solo cargos de Tarapacá; sin convocatorias SLEP en las 3 regiones. Laborum, Computrabajo, Indeed, trabajo.org y sitios de SLEP no se revisaron por tiempo. Descartes: Director/a de Cuarto Ciclo (consultora, colegio no identificable y exige 3 años de cargo directivo), Director/a de Colegio Colchagua (consultora, institución no identificable), Inspector General Quilicura (exige 3 años como inspector general, colegio sin nombre), Coordinadora de Convivencia La Florida (exige 3 años en el mismo cargo, colegio sin nombre), Coordinador de Convivencia de corporación sin comuna ni nombre, reemplazo de coordinación de colegio católico sin nombre, Inspector/a de Ciclo (cargo de inspectoría de ciclo, no inspector general), Profesor de Historia 40 hrs La Florida y base de candidatos Mundoprofes (sin establecimiento identificable), ofertas de Talca, Curicó, Temuco, Copiapó, Biobío y Tarapacá (fuera de las tres regiones). Retiradas por regla de vencimiento (2): colegio-san-jose-de-lampa-fundacion-astoreca-profesor-a-asignatura-no-especificada-lampa, municipalidad-de-maria-pinto-director-a-escuela-chorombo-bajo-maria-pinto."
+    },
     {
       "date": "2026-12-11",
       "found": 17,
