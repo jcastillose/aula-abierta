@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-12 07:22",
+  "updated": "2026-12-13 07:20",
   "runs": [
+    {
+      "date": "2026-12-13",
+      "found": 23,
+      "new": 1,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (única pestaña propia, cerrada al final). Re-verificadas 21 ofertas: 13 fichas de Chiletrabajos abren y siguen vigentes (plazos coinciden) y las 8 convocatorias de Directores para Chile (convocatorias.aspx, 81 abiertas) siguen en el listado; la ficha de LinkedIn de Quinta Normal no se alcanzó a re-abrir. Fuentes con resultado: Directores para Chile (sin convocatorias nuevas en RM, Valparaíso u O'Higgins; Lo Barnechea es escuela diferencial y se excluye), Chiletrabajos (encuentra-un-empleo?2=<consulta>, 11 consultas vía fetch en la misma pestaña), LinkedIn Jobs con geoId (director colegio, inspector general, jefe utp colegio, profesor historia: 1 hallazgo nuevo; inspector general devolvió solo cargos de calidad/ingeniería; descartada Director de Segundo Ciclo de colegio privado sin nombre en Providencia, ya descartada antes). Empleos Públicos (empleospublicos.cl/pub/convocatorias/convocatorias.aspx) carga, pero el listado inicial no muestra convocatorias de SLEP de las tres regiones. WebSearch en nube: 6 consultas sin fichas nuevas verificables (resultados de Jooble sin acceso y avisos antiguos). No revisadas por tiempo: Laborum, Computrabajo, Indeed, trabajo.org, sitios de SLEP y redes de colegios. Descartes: Coordinadora de Convivencia 2027 La Florida y Profesores E. Básica y Media Quilicura (colegio sin nombre), Profesor de Historia 40 hrs La Florida (corporación sin nombre), Director/a de Cuarto Ciclo (consultora, colegio no identificable), Director de Colegio Colchagua y Curicó (consultora o colegio sin nombre), Director Educación Escuela Salud y Carrera UDLA (educación superior). Respaldo con Chrome externo no necesario."
+    },
     {
       "date": "2026-12-12",
       "found": 22,
