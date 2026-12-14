@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-13 07:20",
+  "updated": "2026-12-14 07:20",
   "runs": [
+    {
+      "date": "2026-12-14",
+      "found": 23,
+      "new": 0,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (pestaña propia, cerrada al final). Re-verificadas 15 ofertas vigentes (2 LinkedIn, 13 Chiletrabajos): todas abren y siguen vigentes. Directores para Chile: listado nacional abierto (81 convocatorias, 17 RM, 6 Valparaíso, 8 O'Higgins); las entradas existentes no se re-verificaron una a una esta vez. LinkedIn (director colegio, inspector general, jefe UTP): sin ofertas nuevas válidas; descartada 'Director(a) de Segundo Ciclo' (texto plantilla, sin establecimiento identificable). Laborum: 0 resultados en director de colegio y convivencia escolar. Chiletrabajos: descartadas 'Profesores todas las asignaturas 2027' (genérico, sin establecimiento) y un encargado de convivencia en Lampa (sin establecimiento identificable). No se revisaron Empleos Públicos, Computrabajo, Indeed ni SLEP directos; WebSearch de nube (2 consultas) sin fichas nuevas verificables."
+    },
     {
       "date": "2026-12-13",
       "found": 23,
