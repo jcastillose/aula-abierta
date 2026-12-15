@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-14 07:20",
+  "updated": "2026-12-15 07:24",
   "runs": [
+    {
+      "date": "2026-12-15",
+      "found": 25,
+      "new": 2,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (Browser 1 elegido por ser el primero de la lista; pestaña propia, cerrada al final). Re-verificadas 23 ofertas vigentes: 8 convocatorias de Directores para Chile siguen en el listado nacional con los mismos plazos, 13 fichas de Chiletrabajos abren y siguen vigentes, 2 fichas de LinkedIn abren. Directores para Chile (convocatorias.aspx, 93 abiertas): sin convocatorias nuevas en RM, Valparaíso u O'Higgins (Lo Barnechea es escuela diferencial, excluida). Empleos Públicos (empleospublicos.cl, buscador de la página principal): 'director establecimiento' 0 resultados; 'docente' 1 (cargo de primera infancia, excluido). LinkedIn (geoId Chile, 7 días): director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia; sin ofertas nuevas válidas (descartada 'Director(a) de Segundo Ciclo' por texto plantilla; 'Profesores diferentes áreas' de Rancagua es banco de datos, no vacante). Chiletrabajos (encuentra-un-empleo?2=<consulta>, 12 consultas vía fetch): 2 nuevas; descartadas 2 'Director/a de Cuarto Ciclo' (consultora sin establecimiento), director de colegio en Colchagua vía consultora sin colegio identificable, Director en Punta Arenas e Inspector General en Freire (otras regiones), director e inspector general 'Colegio particular subvencionado de Quilicura' (sin establecimiento identificable), profesor de Historia en La Florida (sin colegio nombrado), inspector/a de ciclo y convocatoria genérica de San Bernardo. Laborum: 0 resultados en inspector general. Computrabajo (trabajo-de-jefe-de-utp): 3 avisos de UTP de 'importante empresa del sector' sin establecimiento identificable, descartados. Nube: 6 consultas WebSearch (concursos SLEP, UTP, inspector general, convivencia Valparaíso, historia O'Higgins, coordinador académico); devolvieron sobre todo Diario Oficial, Jooble, Indeed y fichas de Chiletrabajos ya conocidas, sin fichas nuevas verificables. No se revisaron Indeed ni sitios propios de SLEP o redes de colegios."
+    },
     {
       "date": "2026-12-14",
       "found": 23,
