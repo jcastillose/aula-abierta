@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-15 07:24",
+  "updated": "2026-12-16 07:22",
   "runs": [
+    {
+      "date": "2026-12-16",
+      "found": 25,
+      "new": 1,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (pestaña propia, cerrada al final; funcionó al primer intento). Re-verificadas 24 ofertas vigentes: 8 convocatorias de Directores para Chile (convocatorias.aspx, 93 abiertas) siguen con los mismos plazos y no hay nuevas en RM, Valparaíso ni O'Higgins; 14 fichas de Chiletrabajos abren y siguen vigentes; 2 fichas de LinkedIn abren. Cerrada: Inspector General de Quilpué (Chiletrabajos 3944599, 'anuncio expirado o desactivado por el empleador'). Nueva: profesor de Historia de educación de adultos en Macul (Chiletrabajos 3948673). LinkedIn (geoId Chile, 7 días, cabecera Chile, sin filtros extra): director colegio, inspector general, jefe UTP, convivencia escolar, profesor historia; sin ofertas nuevas válidas (descartadas 'Director(a) de Segundo Ciclo' por texto plantilla, 'Docentes y asistentes 2027' de Maipú por banco genérico sin cargo, 'Profesores diferentes áreas' de Rancagua por banco de datos). Chiletrabajos (encuentra-un-empleo?2=<consulta>, 18 consultas vía fetch): descartadas 'Director/a de Cuarto Ciclo' y 'Director/Inspector General/Director' con plantilla 'empresa del área de educación abre proceso de incorporación de asesores' (sin establecimiento), director de colegio en Colchagua y Curicó vía consultora sin colegio, directores/inspector en Punta Arenas y Temuco y Curicó (otras regiones), banco de candidatos de Mundo Profes (Maipú/Padre Hurtado/Talagante), curso corto de Historia, profesor de Historia en La Florida (sin colegio nombrado), inspector de colegio (no es Inspector General), profesores de Talca y Concepción (otras regiones). Empleos Públicos (empleospublicos.cl, buscador de la portada): 'director establecimiento' 0 resultados. Laborum (empleos-busqueda-director-de-colegio.html?recientes=true): 0 resultados. Nube: 7 consultas de WebSearch (concursos de director y UTP, inspector general, convivencia, profesor de Historia) solo devolvieron Servicio Civil/Diario Oficial antiguos y fichas de Chiletrabajos ya revisadas. No revisadas por tiempo: Computrabajo, Trabajando.cl, sitios propios de SLEP y redes de colegios."
+    },
     {
       "date": "2026-12-15",
       "found": 25,
