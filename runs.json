@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16 07:22",
+  "updated": "2026-12-17 07:23",
   "runs": [
+    {
+      "date": "2026-12-17",
+      "found": 27,
+      "new": 2,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin necesidad de abrir Chrome). Re-verificadas 25 vigentes: 15 fichas de Chiletrabajos abren con plazo vigente; 2 de LinkedIn abren; ofertas de Directores para Chile siguen en el listado oficial de convocatorias abiertas (Barrancas, Santiago Centro, Colchagua, Marga Marga, Las Condes, Vitacura, Maria Pinto, San Vicente). Fuentes: Directores para Chile (https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx) OK, 90 convocatorias abiertas, sin nuevas en las tres regiones; Empleos Públicos (empleospublicos.cl, buscador por cargo) OK pero 0 resultados para 'director establecimiento' y 'docente'; LinkedIn (geoId 104621616, f_TPR=r604800) OK en 6 consultas: nueva 1 (Colegio Coya de Machalí); 'Director(a) de Segundo Ciclo' (Providencia) descartado por texto plantilla genérico sin establecimiento, 'Director pedagógico Valparaíso' ya existente; Laborum: sin resultados útiles (0 para director de colegio y convivencia escolar; 1 de profesor de historia en Concepción, fuera de región y vencido); Chiletrabajos (buscador /encuentra-un-empleo con parámetros 2, order_by, ord, 11 consultas, 29 fichas vigentes revisadas): nueva 1 (Fundación Educacional Sector Poniente). Descartes Chiletrabajos: Director/a de Cuarto Ciclo x2 (sin establecimiento identificable, plantilla duplicada, exige 3 años en cargos directivos); Inspector General Quilicura y Director Quilicura (exigen 3 años previos en el mismo cargo, sin nombre); Director/a Rancagua, Colchagua, Valparaíso y equipo directivo poniente vía consultoras (sin establecimiento identificable); Coordinadoras de convivencia Santiago (sin establecimiento, exigen 3 años); Inspector/a de ciclo (no es Inspector General); varios Profesor/a Historia sin establecimiento o banco de candidatos de un reclutador; ofertas de Araucanía, Maule, Coquimbo, Biobío y Magallanes fuera de región. Web (WebSearch, 6 consultas): sin fichas nuevas verificables; resultados mayormente antiguos (Diario Oficial, antares.serviciocivil.cl, jooble). Indeed y Computrabajo no se revisaron en esta ejecución. Retiradas por regla de vencimiento (1): colegio-los-angeles-de-santiago-corporacion-educacional-san-miguel-profesor-a-de-reemplazo-historia-40-horas-san-miguel."
+    },
     {
       "date": "2026-12-16",
       "found": 25,
