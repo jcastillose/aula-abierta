@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-17 07:23",
+  "updated": "2026-12-18 07:21",
   "runs": [
+    {
+      "date": "2026-12-18",
+      "found": 29,
+      "new": 2,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin abrir Chrome). Re-verificadas 26 vigentes: 16 fichas de Chiletrabajos abren sin marca de cierre; 2 de LinkedIn (Coya de Machalí y docente directivo de Valparaíso) siguen publicadas; 8 entradas de Directores para Chile siguen en el listado oficial (Barrancas, Santiago Centro, Colchagua, Marga Marga, Las Condes, Vitacura, María Pinto, San Vicente). Fuentes: Directores para Chile OK (convocatorias.aspx, 100 abiertas): nuevas SLEP Del Pino (RM) y SLEP Los Andes (Valparaíso); Puelche, Los Álamos, Hualpén, Tomé y otros quedan fuera de región; Escuela de Educación Diferencial Del Pino y Lo Barnechea descartadas. Empleos Públicos (empleospublicos.cl, portada) abre pero solo mostró un aviso de salud, sin cargos docentes. LinkedIn (geoId 104621616, f_TPR=r604800) OK en 4 consultas (director colegio, inspector general, jefe UTP, encargado convivencia escolar): nada nuevo; descartados avisos de inspección técnica industrial, direcciones de programas de fundación social y de colegios bilingües. LinkedIn de la oferta de Colegio Quinta Normal no se re-abrió. Chiletrabajos (buscador encuentra-un-empleo, 14 consultas): sin nuevas; descartados Inspector General Quilicura (3 años en el cargo, sin nombre), Profesor Historia La Florida (corporación sin establecimiento identificable), coordinadores de convivencia sin establecimiento nombrado, Subdirector de Pastoral y subdirecciones de institutos técnicos. WebSearch (6 consultas): sin fichas nuevas verificables, resultados antiguos del Diario Oficial y Servicio Civil. Laborum, Computrabajo, Indeed y redes de colegios no se revisaron en esta ejecución."
+    },
     {
       "date": "2026-12-17",
       "found": 27,
