@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18 07:21",
+  "updated": "2026-12-19 07:21",
   "runs": [
+    {
+      "date": "2026-12-19",
+      "found": 29,
+      "new": 0,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin abrir Chrome). Re-verificadas 29 vigentes: 16 fichas de Chiletrabajos abren sin marca de cierre; 3 de LinkedIn (Quinta Normal, Coya de Machalí, docente directivo Valparaíso) siguen publicadas; 10 entradas de Directores para Chile siguen en el listado oficial (Del Pino, Los Andes, Barrancas, Santiago Centro, Colchagua, Marga Marga, Las Condes, Vitacura, María Pinto, San Vicente). Fuentes: Directores para Chile OK (convocatorias.aspx, 95 abiertas): sin nuevas en las tres regiones; el resto está fuera de región o es educación diferencial. Empleos Públicos (empleospublicos.cl, portada) abre pero solo muestra avisos no docentes. LinkedIn (geoId 104621616, f_TPR=r604800) OK en 6 consultas (director colegio, inspector general, jefe UTP, encargado convivencia escolar, coordinador académico colegio, profesor historia): nada nuevo; descartados avisos de inspección industrial, cargos universitarios y programas de fundación social. Chiletrabajos (buscador encuentra-un-empleo?2=<consulta>&order_by=2&ord=DESC, 20 consultas): sin nuevas; descartados Encargado de Convivencia de Curacaví, Quilpué y bloque de profesores de Maipú/Padre Hurtado/Talagante (sin establecimiento nombrado), profesor de historia La Florida (sin establecimiento identificable), Concepción y Curicó (fuera de región). Laborum: 0 resultados para director de colegio y página sin listado para profesor de historia. WebSearch (6 consultas): solo resultados antiguos (Diario Oficial, Servicio Civil, municipios 2023-2025), sin fichas nuevas verificables. Computrabajo, Indeed y redes de colegios no se revisaron."
+    },
     {
       "date": "2026-12-18",
       "found": 29,
