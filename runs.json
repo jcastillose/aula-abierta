@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-19 07:21",
+  "updated": "2026-12-20 07:21",
   "runs": [
+    {
+      "date": "2026-12-20",
+      "found": 28,
+      "new": 0,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (sin abrir Chrome; 2 pestañas, cerradas al terminar). Re-verificadas 25 vigentes: 11 fichas de Chiletrabajos abren y siguen vigentes; la del Jefe/a Técnico/a (UTP) 2027 de Colegio Quinta Normal en Chiletrabajos aparece expirada o desactivada por el empleador (se cierra; el aviso 'Planta Docente 2027' de la Municipalidad de Quinta Normal sigue en LinkedIn); 3 de LinkedIn siguen publicadas (Coya de Machalí con plazo 26-12-2026, Quinta Normal, Evaluar Valparaíso); 10 entradas de Directores para Chile siguen en el listado oficial. Fuentes: Directores para Chile OK (convocatorias.aspx, 95 convocatorias): sin nuevas en las tres regiones; Lo Barnechea es educación diferencial; Del Pino trae 4, una diferencial ya descartada. Empleos Públicos (empleospublicos.cl, portada) abre pero muestra solo avisos no docentes. LinkedIn (geoId 104621616, f_TPR=r604800) OK en 6 consultas: nada nuevo; cabecera 'Chile' y filtros intactos aunque redirige a search-results; descartados Director Pedagógico 2027 de Evaluar (Maule), cargos universitarios, fundaciones sociales y avisos de inspección industrial. Chiletrabajos (buscador encuentra-un-empleo?2=<consulta>&order_by=2&ord=DESC, 20 consultas vía fetch): sin nuevas; descartados Director/a de Cuarto Ciclo x2 (consultora sin establecimiento, exige 3 años de cargo directivo), Director de Colegio Colchagua (consultora sin colegio), Director de Coyhaique y Curicó (fuera de región), Subdirector de Pastoral San Bernardo (cargo pastoral), Inspector de Colegio (patio). Laborum: 0 resultados para director de colegio y página sin listado para inspector general. Computrabajo, Trabajando.cl, SLEP y redes de colegios no se revisaron por tiempo. WebSearch (6 consultas cruzando cargo y región): solo devolvió Diario Oficial, antares/adp.serviciocivil.cl con concursos de Alta Dirección Pública no escolares y fichas antiguas de Chiletrabajos; sin ofertas nuevas verificables. Indeed no apareció con fichas útiles."
+    },
     {
       "date": "2026-12-19",
       "found": 29,
