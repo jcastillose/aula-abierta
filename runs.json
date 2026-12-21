@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-20 07:21",
+  "updated": "2026-12-21 07:21",
   "runs": [
+    {
+      "date": "2026-12-21",
+      "found": 29,
+      "new": 1,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (pestaña propia, cerrada al terminar; no se abrió Chrome). Re-verificadas las 28 ofertas vigentes: 15 fichas de Chiletrabajos abren y siguen publicadas (la UTP de Colegio Quinta Normal sigue marcada expirada, ya cerrada); 3 de LinkedIn siguen publicadas (Coya Machalí, Evaluar Valparaíso, Quinta Normal); 10 de Directores para Chile siguen en convocatorias.aspx (95 abiertas, ninguna nueva en Metropolitana, Valparaíso u O'Higgins; María Pinto vence hoy 21-12). Fuentes: Directores para Chile OK (convocatorias.aspx); LinkedIn (geoId 104621616, f_TPR=r604800) OK en 4 consultas (director colegio, inspector general, jefe UTP, encargado convivencia escolar), sin cargos escolares nuevos, cabecera Chile y filtros intactos; no se corrieron coordinador académico ni profesor historia. Chiletrabajos (buscador encuentra-un-empleo?2=<consulta>&order_by=2&ord=DESC, 20 consultas vía fetch): 1 nueva. Descartados: Inspector General Kings School San Bernardo (exige 4 a 5 años como Inspector General), Inspector General y Director de colegio subvencionado de Quilicura (sin nombre y exigen 3 años en el cargo), Equipo directivo y Profesores 2027 de Quilicura, Profesor Historia 40 hrs La Florida y Docentes sector oriente (sin establecimiento identificable), Jefe UTP Curicó y Director Coyhaique/Curicó (fuera de región), Convivencia escolar Copiapó (curso), inspectores de patio. Computrabajo (listados por consulta vía fetch): solo avisos anónimos o no escolares. WebSearch (6 consultas cargo x región): solo Diario Oficial, ADP/Servicio Civil de concursos no escolares y fichas antiguas de Chiletrabajos, sin nada nuevo verificable. Empleos Públicos, Laborum, Trabajando.cl, Indeed, SLEP y redes de colegios no se revisaron por tiempo."
+    },
     {
       "date": "2026-12-20",
       "found": 28,
@@ -203,13 +210,6 @@
       "new": 1,
       "closed": 0,
       "note": "Navegador: Claude in Chrome no usable (dos navegadores conectados sin selección posible en ejecución autónoma); se usó el navegador integrado. Archivos de estado leídos del conector de GitHub y comprobados contra la copia publicada. Re-verificadas 4 ofertas (Chiletrabajos 3890280 y 3930181 abren y siguen vigentes, expiran 28-11-2026 y 25-01-2027). Funcionó: Chiletrabajos (fichas por URL directa con fetch desde la propia página, 20 fichas leídas), Computrabajo (listados /trabajo-de-<consulta> con fetch y DOM: director-de-colegio, jefe-de-utp, inspector-general, encargado-de-convivencia-escolar, profesor-de-historia, coordinador-academico; solo traen resultados útiles de colegios anónimos), WebSearch estándar (6 consultas cruzando cargo y región: devuelve sobre todo fichas de Chiletrabajos, Jooble, Diario Oficial y Servicio Civil con avisos antiguos). No se alcanzaron LinkedIn, Laborum (falló en la ejecución anterior), Indeed, Empleos Públicos ni sitios de SLEP. Descartes: director en Rancagua (empleador confidencial y 3 años de experiencia exigidos), director en Valparaíso 3888896 (empleador sin identificar, pide 3 a 5 años en cargos directivos), director de Quilicura (sin establecimiento y 3 años como director), director y UTP de Santiago Centro en Computrabajo ('importante empresa del sector', UTP pide tramo avanzado y experiencia previa como UTP), UTP de La Reina (sin establecimiento identificable), director y subdirector de Curicó y rector de Los Ángeles (fuera de las tres regiones), inspector general de Valparaíso y de Quilpué, jefe de UTP de Santiago, orientador, coordinador de convivencia de Renca y psicólogo de Lampa (vencidos o fuera de cargo), co-docente de formación general en Lo Espejo (reemplazo de otra asignatura)."
-    },
-    {
-      "date": "2026-11-24",
-      "found": 4,
-      "new": 4,
-      "closed": 0,
-      "note": "Navegador: Claude in Chrome no usable (dos navegadores conectados sin selección posible en ejecución autónoma); se usó el navegador integrado. Estado previo vacío, sin re-verificación. Funcionó: Chiletrabajos (fichas por URL directa abren bien, ofertas vigentes con fecha de expiración; su buscador interno devolvió resultados irrelevantes), Computrabajo (listado con JS de a[href*='ofertas-de-trabajo/'] funciona; una URL larga dio error 400). Falló: Laborum (director-de-colegio devolvió 'No encontramos lo que estás buscando'). No se alcanzaron LinkedIn, Indeed, Empleos Públicos, Servicio Civil ni sitios de SLEP. WebSearch estándar (7 consultas cruzando cargo y región) devolvió sobre todo enlaces a Chiletrabajos y diarios oficiales. Fichas abiertas: Chiletrabajos 8, Computrabajo 1, otras 1. Descartes: aviso de colegio subvencionado de Quilicura sin establecimiento identificable; encargado de convivencia de Curacaví sin establecimiento identificable y con 4 años de experiencia exigidos; UTP de Santiago Centro de 'importante empresa del sector' sin establecimiento; profesor de Historia PAES (preuniversitario); jefe de humanidades de Providencia, inspector general de Valparaíso y UTP de Curicó, todos expirados; jefe UTP de Lo Errázuriz en CazVid verificado hace 3 años."
     }
   ]
 }
