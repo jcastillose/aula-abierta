@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-21 07:21",
+  "updated": "2026-12-22 07:21",
   "runs": [
+    {
+      "date": "2026-12-22",
+      "found": 31,
+      "new": 3,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (pestaña propia; no se abrió Chrome). Re-verificadas las 28 ofertas vigentes: 16 fichas de Chiletrabajos abren y siguen publicadas; 3 de LinkedIn abren (Coya Machalí, Evaluar Valparaíso, Quinta Normal); 9 concursos de Directores para Chile siguen en convocatorias.aspx. María Pinto ya no aparece (plazo vencido el 21-12): cerrada. Fuentes: Directores para Chile OK (convocatorias.aspx, 97 filas; Lo Barnechea y SLEP Del Pino son escuelas de educación diferencial, excluidas). LinkedIn (geoId 104621616, f_TPR=r604800) OK en 5 consultas (director colegio, inspector general, jefe utp, encargado convivencia escolar, profesor historia), cabecera Chile, sin cargos escolares nuevos; no se corrió coordinador académico. Chiletrabajos (encuentra-un-empleo?2=<consulta>&order_by=2&ord=DESC, 20 consultas por fetch desde la propia pestaña): 3 nuevas. Descartados: UTP de colegio subvencionado de Quilicura (sin nombre), Inspector General Kings School (exige 4 a 5 años en el cargo, ya descartado), Director Coyhaique y Concepción fuera de región, Educador diferencial Valparaíso, Profesor Historia de Concepción. WebSearch (6 consultas cargo x región): solo Diario Oficial, ADP de concursos no escolares y fichas de Chiletrabajos ya conocidas. Empleos Públicos: portal carga pero no se ejecutó la búsqueda con filtros (no revisado a fondo). Laborum, Computrabajo, Indeed, Trabajando, SLEP y redes de colegios no se revisaron por tiempo."
+    },
     {
       "date": "2026-12-21",
       "found": 29,
@@ -203,13 +210,6 @@
       "new": 11,
       "closed": 0,
       "note": "Navegador: Claude in Chrome (una sola pestaña de trabajo, sin selección de navegador necesaria). Archivos de estado leídos del conector de GitHub y de la copia publicada para merge.py. Re-verificadas las 5 ofertas vigentes en Chiletrabajos (abren; expiran 28-11-2026, 04-01-2027 y 25-01-2027; la de Viña del Mar ahora declara expiración 04-01-2027). Fuente nueva y productiva: Directores para Chile (https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx), con 90 convocatorias abiertas en el país y 40 en las tres regiones (25 Metropolitana, 7 Valparaíso, 8 O'Higgins); se registran agrupadas por sostenedor porque las bases (PDF) solo se pudieron abrir de una (República de México) y sus requisitos legales no se leyeron completos: quedan como requisito por confirmar. Excluida la Escuela de Educación Diferencial de Lo Barnechea. Funcionó: LinkedIn (cuatro consultas: director colegio, jefe UTP, inspector general colegio; la URL se redirige a /jobs/search-results/ con cabecera Chile y sin filtros agregados; solo apareció la oferta de director en Colchagua de consultora, ya descartada por empleador confidencial y 3 años de experiencia), Empleos Públicos (buscador abre, pero sin resultados para 'director escuela'; no se alcanzó a revisar SLEP desde ahí), WebSearch estándar (2 consultas de concursos: solo devuelve PDFs del Diario Oficial y fichas de Servicio Civil). No se alcanzaron Laborum, Computrabajo, Indeed ni sitios de redes de colegios en esta ejecución. Pendiente para próximas ejecuciones: abrir las bases de cada concurso y desglosar por establecimiento."
-    },
-    {
-      "date": "2026-11-24",
-      "found": 5,
-      "new": 1,
-      "closed": 0,
-      "note": "Navegador: Claude in Chrome no usable (dos navegadores conectados sin selección posible en ejecución autónoma); se usó el navegador integrado. Archivos de estado leídos del conector de GitHub y comprobados contra la copia publicada. Re-verificadas 4 ofertas (Chiletrabajos 3890280 y 3930181 abren y siguen vigentes, expiran 28-11-2026 y 25-01-2027). Funcionó: Chiletrabajos (fichas por URL directa con fetch desde la propia página, 20 fichas leídas), Computrabajo (listados /trabajo-de-<consulta> con fetch y DOM: director-de-colegio, jefe-de-utp, inspector-general, encargado-de-convivencia-escolar, profesor-de-historia, coordinador-academico; solo traen resultados útiles de colegios anónimos), WebSearch estándar (6 consultas cruzando cargo y región: devuelve sobre todo fichas de Chiletrabajos, Jooble, Diario Oficial y Servicio Civil con avisos antiguos). No se alcanzaron LinkedIn, Laborum (falló en la ejecución anterior), Indeed, Empleos Públicos ni sitios de SLEP. Descartes: director en Rancagua (empleador confidencial y 3 años de experiencia exigidos), director en Valparaíso 3888896 (empleador sin identificar, pide 3 a 5 años en cargos directivos), director de Quilicura (sin establecimiento y 3 años como director), director y UTP de Santiago Centro en Computrabajo ('importante empresa del sector', UTP pide tramo avanzado y experiencia previa como UTP), UTP de La Reina (sin establecimiento identificable), director y subdirector de Curicó y rector de Los Ángeles (fuera de las tres regiones), inspector general de Valparaíso y de Quilpué, jefe de UTP de Santiago, orientador, coordinador de convivencia de Renca y psicólogo de Lampa (vencidos o fuera de cargo), co-docente de formación general en Lo Espejo (reemplazo de otra asignatura)."
     }
   ]
 }
