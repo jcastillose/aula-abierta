@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-22 07:21",
+  "updated": "2026-12-23 07:21",
   "runs": [
+    {
+      "date": "2026-12-23",
+      "found": 30,
+      "new": 0,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (sin incidentes). Re-verificadas 30 ofertas vigentes: 18 de Chiletrabajos (fetch de cada ficha), 9 concursos en Directores para Chile (siguen en el listado de convocatorias abiertas) y 3 de LinkedIn (abren y vigentes). Cerrada: Subdirector/a Ciclo Básica La Pintana (Belén Educa), Chiletrabajos la declara expirada o desactivada. Fuentes nuevas: Directores para Chile (97 convocatorias abiertas, todas las de RM, Valparaíso y O'Higgins ya estaban registradas; Lo Barnechea es escuela diferencial, excluida). Chiletrabajos: 14 consultas (director, subdirector, inspector general, UTP, convivencia, coordinador, historia, formación ciudadana, etc.) sin ofertas nuevas pertinentes. LinkedIn: director colegio (9 resultados, ninguno pertinente en las tres regiones), inspector general y jefe UTP (resultados ajenos a educación). Laborum: director-de-colegio y convivencia-escolar 0 resultados; inspector-general 1 (Inspector General en San Bernardo, subvencionado), descartado por exigir 4 a 5 años como Inspector General. Empleos Públicos: búsqueda 'director establecimiento educacional' 0 convocatorias. Descartes: aviso de profesor de Historia 40 hrs en La Florida (Chiletrabajos 3936528) sin establecimiento ni sostenedor identificable; avisos genéricos de profesores todas las asignaturas. No se probaron Computrabajo, Indeed, Trabajando ni redes de colegios; WebSearch (6 consultas) devolvió solo documentos del Servicio Civil y avisos ya conocidos o vencidos. Sin Chrome externo de respaldo necesario."
+    },
     {
       "date": "2026-12-22",
       "found": 31,
@@ -203,13 +210,6 @@
       "new": 0,
       "closed": 0,
       "note": "Navegador: Chrome externo (Claude in Chrome) no conectado tras dos intentos; no se abrió Chrome con open -a. Se usó el navegador integrado de la app. Re-verificadas las 16 ofertas vigentes: las 5 de Chiletrabajos abren y siguen activas (Maipú expira 28-11, Viña del Mar 04-01-2027, Talagante 25-01-2027); las 11 de Directores para Chile (https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx, 97 convocatorias abiertas en el país) siguen listadas con los mismos plazos y número de concursos por sostenedor. El PDF de bases de SLEP Santiago Centro devuelve 403 desde la nube (no se reabrió). Sin convocatorias nuevas en las tres regiones en Directores para Chile (las nuevas del día son de Tomé, Valle Diguillín, Llanquihue, Punilla Cordillera, Huasco, Collipulli, Galvarino, Valdivia, etc., fuera de alcance). Falló: LinkedIn (el navegador integrado redirige a authwall de registro; no se puede iniciar sesión). Empleos Públicos funcionó (buscador por cargo 'director' devuelve 9 resultados, ninguno escolar: biblioteca, museos, CFT). WebSearch estándar (6 consultas: concursos director/UTP SLEP, inspector general, convivencia, profesor historia, coordinador académico) devolvió sobre todo PDFs del Diario Oficial y fichas de Chiletrabajos. Fichas abiertas en Chiletrabajos: 12. Descartadas: encargado de convivencia en colegio subvencionado de Lampa (establecimiento sin nombre y título del aviso pide psicólogo/a o asistente social); coordinadora de convivencia de Independencia, convivencia de Renca y Maipú, reemplazo de historia en Playa Ancha, coordinador y subdirector de Curicó (todos vencidos o desactivados, y Curicó fuera de región); profesor de historia PAES de preuniversitario (excluido); coordinador de matemáticas en Chicureo (otra asignatura). No se revisaron Laborum, Computrabajo, Indeed ni redes de colegios por tiempo."
-    },
-    {
-      "date": "2026-11-24",
-      "found": 16,
-      "new": 11,
-      "closed": 0,
-      "note": "Navegador: Claude in Chrome (una sola pestaña de trabajo, sin selección de navegador necesaria). Archivos de estado leídos del conector de GitHub y de la copia publicada para merge.py. Re-verificadas las 5 ofertas vigentes en Chiletrabajos (abren; expiran 28-11-2026, 04-01-2027 y 25-01-2027; la de Viña del Mar ahora declara expiración 04-01-2027). Fuente nueva y productiva: Directores para Chile (https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx), con 90 convocatorias abiertas en el país y 40 en las tres regiones (25 Metropolitana, 7 Valparaíso, 8 O'Higgins); se registran agrupadas por sostenedor porque las bases (PDF) solo se pudieron abrir de una (República de México) y sus requisitos legales no se leyeron completos: quedan como requisito por confirmar. Excluida la Escuela de Educación Diferencial de Lo Barnechea. Funcionó: LinkedIn (cuatro consultas: director colegio, jefe UTP, inspector general colegio; la URL se redirige a /jobs/search-results/ con cabecera Chile y sin filtros agregados; solo apareció la oferta de director en Colchagua de consultora, ya descartada por empleador confidencial y 3 años de experiencia), Empleos Públicos (buscador abre, pero sin resultados para 'director escuela'; no se alcanzó a revisar SLEP desde ahí), WebSearch estándar (2 consultas de concursos: solo devuelve PDFs del Diario Oficial y fichas de Servicio Civil). No se alcanzaron Laborum, Computrabajo, Indeed ni sitios de redes de colegios en esta ejecución. Pendiente para próximas ejecuciones: abrir las bases de cada concurso y desglosar por establecimiento."
     }
   ]
 }
