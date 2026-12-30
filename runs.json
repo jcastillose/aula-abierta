@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-29 07:24",
+  "updated": "2026-12-30 07:22",
   "runs": [
+    {
+      "date": "2026-12-30",
+      "found": 28,
+      "new": 1,
+      "closed": 3,
+      "note": "Navegador: Claude in Chrome (sin necesidad de abrir Chrome). Re-verificadas 27 vigentes: 19 fichas de Chiletrabajos abren sin señal de cierre; 6 concursos de Directores para Chile (directoresparachile.cl/pub/convocatorias/convocatorias.aspx) siguen abiertos; Colegio Lampa (Laborum) y Quinta Normal (LinkedIn) siguen. Cerradas: San Vicente (ya no figura en el portal y plazo vencido el 29-12), Colegio San Adrián (LinkedIn: no acepta postulaciones) y Hijas de María Auxiliadora (el enlace ahora muestra otro cargo, Director Pedagógico de la UDLA, de educación superior). Fuentes: Directores para Chile OK; LinkedIn OK con geoId 104621616 (5 consultas: director colegio, inspector general, jefe UTP, convivencia escolar, profesor historia; get_page_text vacío justo tras navegar, se resolvió esperando 4 s); Laborum OK (director de colegio y jefe de utp 0 resultados, profesor de historia 2); Chiletrabajos OK por fetch a /encuentra-un-empleo?2=<consulta>&order_by=fecha desde el navegador (15 consultas); Empleos Públicos (empleospublicos.cl/pub/convocatorias/convabiertas.aspx) solo carga el listado de filtros por institución, sin ofertas docentes visibles, no se pudo filtrar; Computrabajo, Trabajando e Indeed no revisados. Nube: 6 consultas WebSearch sin ofertas vigentes nuevas útiles. Descartes: directora 5 años en el cargo (Santiago), inspector general San Bernardo (4 a 5 años como inspector general), inspector general Quilpué (colegio sin nombre ni sostenedor), director Colchagua vía consultora (publicado en noviembre), coordinador académico Viña (más de 30 días), coordinadores de Chiguayante y Antofagasta (otras regiones), jefaturas de departamento Vallenar (Atacama), coordinador académico OTEC, cargos de pastoral y de educación superior. Nuevas: 1."
+    },
     {
       "date": "2026-12-29",
       "found": 30,
@@ -203,13 +210,6 @@
       "new": 0,
       "closed": 0,
       "note": "Navegador: Claude in Chrome (se eligio el primero de 2 conectados, sin indicador inUse). Base leida desde GitHub Pages (el conector devolvio el contenido en linea). Directores para Chile: portal https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx cargo (79 abiertas; RM 19, Valparaiso 7, O'Higgins 8): las 13 ofertas vigentes siguen publicadas, sin concursos nuevos en las 3 regiones (se descarta Escuela de Ed. Diferencial Lo Barnechea por ser educacion especial). LinkedIn (geoId 104621616, f_TPR=r604800): director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia y coordinador academico colegio abiertas; sin resultados educativos nuevos en las 3 regiones; ficha de Quinta Normal sigue activa. Chiletrabajos: fichas de Claudio Matte (expira 04-01-2027) y SNA Educa Talagante (expira 25-01-2027) abren y vigentes; otras fichas abiertas y descartadas: Director/a Rancagua (empresa confidencial, exige 3 anos en liderazgo), Director FAE Rancagua (psicologia/trabajo social, expirado), Jefe depto humanidades Providencia (expirado), Profesor Historia PAES (preuniversitario), reemplazo Historia Valparaiso (expirado), reemplazo Historia Santiago (expirado), Profesor Basica Historia Curicó (fuera de region), Lenguaje Maipu (otra asignatura). Laborum: busqueda director-de-colegio con 0 resultados y profesor-de-historia no cargo el listado. Empleos Publicos, sitios de SLEP, Computrabajo, Indeed y redes de colegios no se alcanzaron a revisar en el navegador; busquedas en nube (WebSearch, 9 consultas) solo devolvieron enlaces de Chiletrabajos ya considerados. Computrabajo, Indeed y Empleos Publicos quedan pendientes para la proxima ejecucion. Chiletrabajos: javascript_tool bloqueado por el lector; el listado por categoria devolvio pagina no encontrada."
-    },
-    {
-      "date": "2026-12-01",
-      "found": 13,
-      "new": 0,
-      "closed": 0,
-      "note": "Navegador: Claude in Chrome (se eligio el primero de 2 conectados). Archivos base leidos desde GitHub Pages (el conector GitHub devolvio el contenido en linea, no como archivo). Directores para Chile: listado abierto abierto y abre; los 10 concursos vigentes siguen abiertos, sin concursos nuevos en las tres regiones (el unico nuevo en RM es de educacion diferencial, excluido). Chiletrabajos: fichas de Claudio Matte y SNA Educa abren y vigentes; descartados Director media Valparaiso (establecimiento no identificable, requisitos plantilla) y jefatura de humanidades (expirada). LinkedIn: ficha de Quinta Normal vigente; la busqueda por listado dio resultados irrelevantes y luego authwall, no se ingresaron credenciales. Empleos Publicos: portal abre pero sin cargos escolares en las tres regiones identificables. Laborum, Computrabajo, Indeed y 6 busquedas web en la nube sin fichas verificables nuevas. Sin ofertas nuevas."
     }
   ]
 }
