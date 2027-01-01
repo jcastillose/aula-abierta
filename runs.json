@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-31 07:21",
+  "updated": "2027-01-01 07:20",
   "runs": [
+    {
+      "date": "2027-01-01",
+      "found": 29,
+      "new": 1,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin necesidad de abrir Chrome). Directores para Chile: funcionó en directoresparachile.cl/pub/convocatorias/convocatorias.aspx, 83 convocatorias abiertas; confirmados los 5 concursos SLEP ya registrados y detectado uno nuevo (SLEP Los Parques, 5 establecimientos). Empleos Públicos: el portal redirige a index.aspx y solo muestra filtros por institución; no se pudo leer convocatorias de SLEP (revisión incompleta). LinkedIn (geoId Chile, f_TPR semana): consultas director colegio, inspector general, jefe utp y encargado convivencia escolar sin ofertas nuevas en alcance; fichas de Chimbarongo y Quinta Normal siguen abiertas. Consultas persona 'profesor historia' y 'coordinador académico' no ejecutadas en LinkedIn. Chiletrabajos: se reabrieron por HTTP las 21 fichas vigentes (todas abren y con expiración vigente) más Laborum Lampa. La búsqueda interna de Chiletrabajos no respondió con filtro; se evaluaron fichas sugeridas por búsqueda web. Descartadas: Inspector/a enseñanza media La Reina (supervisión de patios), Docente/Relator de curso de inspector (capacitación), Docente Historia La Florida (sin establecimiento identificable), avisos genéricos 'todas las asignaturas'. Computrabajo, Indeed, Trabajando.cl no revisados esta vez. Búsqueda web en nube: 6 consultas; devolvieron sobre todo Diario Oficial y fichas ya conocidas. Retiradas por regla de vencimiento (2): municipalidad-de-las-condes-director-a-de-establecimiento-2-concursos-abiertos-las-condes, municipalidad-de-vitacura-director-a-colegio-antartica-chilena-vitacura."
+    },
     {
       "date": "2026-12-31",
       "found": 28,
@@ -203,13 +210,6 @@
       "new": 0,
       "closed": 2,
       "note": "Navegador: Claude in Chrome (un solo navegador conectado; todo funcionó). Datos base descargados con curl del sitio publicado y GitHub para data.json y merge.py. Directores para Chile (convocatorias.aspx) funcionó: 77 abiertas, ninguna nueva en Metropolitana, Valparaíso ni O'Higgins; Cartagena ya no figura (plazo 03-12) y se cierra; Chorombo Bajo vence hoy 04-12 23:59. Chiletrabajos: 3884360 y 3930181 abren y siguen vigentes; 3936528 (historia 40 h, La Florida) descartada por sostenedor genérico sin nombre; 3891577 expirada y sin relación. LinkedIn (geoId 104621616, 5 consultas: director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia) funcionó pero devolvió ruido o cargos fuera de alcance (preuniversitario, universidades, inspector de patio, programas sociales); ficha de Lampa dice 'Not currently accepting applications' y se cierra; Quinta Normal sigue publicada. Laborum (director de colegio: 0; profesor de historia: 1 aviso de Concepción, fuera de región y vencido). Empleos Públicos: portada sin cargos escolares, no se aplicó buscador. Nube: 3 búsquedas estándar sin avisos nuevos verificables; aviso de Escuelas Pías (profesor de historia, 24-11) visto solo como relacionado, no se pudo abrir la ficha, no incorporado. Computrabajo, Indeed, sitios de SLEP y redes de colegios no se revisaron."
-    },
-    {
-      "date": "2026-12-03",
-      "found": 13,
-      "new": 1,
-      "closed": 1,
-      "note": "Navegador: Claude in Chrome (se eligió el primero de la lista, sin indicador de uso). GitHub conectó para leer data.json y merge.py pero runs.json se descargó del sitio publicado con curl. Directores para Chile: portal https://www.directoresparachile.cl/pub/convocatorias/convocatorias.aspx funcionó (78 convocatorias abiertas, sin nuevas en RM, Valparaíso ni O'Higgins; SLEP Los Libertadores ya no figura, se marca cerrada). LinkedIn (geoId 104621616, 5 consultas: director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia) funcionó; solo una oferta nueva (profesor genérico en Lampa) y se re-verificó Quinta Normal; las demás consultas devolvieron ruido (calidad, construcción). Laborum (5 consultas) sin avisos válidos: único resultado de historia es de Concepción y vencido. Computrabajo: avisos de Director y Jefe UTP en Santiago Centro y UTP en La Reina descartados por no identificar establecimiento ni sostenedor; reemplazo de historia de primer ciclo en Cerrillos descartado por nivel (1° a 4° básico) y antigüedad de más de 30 días. Chiletrabajos: 3884360 y 3930181 abren y siguen vigentes; avisos de profesores todas las asignaturas (3931568) y encargado de convivencia en Lampa (3913984) descartados por establecimiento anónimo; 3888117, 3871568, 3861064 expirados. Empleos Públicos: portal cargó pero la portada solo muestra convocatorias genéricas, sin cargos escolares; no se aplicó buscador. Búsquedas en la nube (6 consultas) solo devolvieron enlaces ya revisados de Chiletrabajos o PDFs sin relación; Indeed y Trabajando no se probaron. Sitios de SLEP y redes de colegios no se revisaron por tiempo."
     }
   ]
 }
