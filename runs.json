@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-01 07:20",
+  "updated": "2027-01-02 07:20",
   "runs": [
+    {
+      "date": "2027-01-02",
+      "found": 30,
+      "new": 1,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin necesidad de abrir Chrome). Re-verificadas 26 ofertas vigentes: 20 fichas de Chiletrabajos abren (fetch desde el sitio) y los 6 concursos de Directores para Chile siguen en postulación (83 abiertos en total; en RM, Valparaíso y O'Higgins solo los ya registrados: Los Parques, Del Pino, Barrancas, Santiago Centro, Los Andes, Colchagua). No revisadas (enlace no abierto): 2 de LinkedIn (Chimbarongo, Quinta Normal) y 1 de Laborum (Colegio Lampa). LinkedIn: 'director colegio' (10 resultados, ninguno escolar útil) e 'inspector general colegio' (1, no escolar docente); no se probaron las otras consultas por tiempo. Laborum: 'jefe de utp' y 'convivencia escolar' 0 resultados (URL con recientes=true funciona). Chiletrabajos: la búsqueda por URL devuelve listado genérico; se llegó a fichas vía WebSearch. Nube: 6 consultas (concursos director RM, jefe UTP SLEP, inspector general, convivencia Valparaíso, profesor historia, coordinador académico O'Higgins); resultados mayormente Diario Oficial y Chiletrabajos. Nueva: director de colegio en Colchagua (LEGU). Descartadas: profesor de Historia 40 hrs La Florida (3936528) por sin establecimiento identificable; coordinador PIE Chimbarongo (educación diferencial); inspector enseñanza media 3953999 no abierto (probable inspector de pasillo); coordinador convivencia Chimbarongo 3954972 ya registrado (se agrega Chiletrabajos a source). No se revisaron Computrabajo, Indeed, redes de colegios ni SLEP individuales. Retiradas por regla de vencimiento (1): colegio-coya-de-machali-aviso-via-consultora-adine-coordinador-a-de-convivencia-educativa-machali."
+    },
     {
       "date": "2027-01-01",
       "found": 29,
@@ -203,13 +210,6 @@
       "new": 1,
       "closed": 1,
       "note": "Navegador: Claude in Chrome (un navegador conectado; funcionó todo). Datos base por curl del sitio publicado (el conector de GitHub entregó solo data.json). Directores para Chile (convocatorias.aspx) funcionó: 76 abiertas, sin nuevas en las tres regiones; Escuela Chorombo Bajo ya no figura (plazo 04-12) y se cierra. Se abrieron fichas vigentes: Chiletrabajos 3884360 y 3930181 (siguen activas), LinkedIn 4495554108 (activa). Las demás 7 ofertas vigentes se confirman en el listado de Directores para Chile. LinkedIn (geoId 104621616, 6 consultas: director colegio, jefe UTP, inspector general colegio, profesor historia, encargado convivencia escolar, coordinador académico colegio): solo ruido universitario, social o de otras industrias; cabecera Chile correcta. Empleos Públicos: portada sin cargos escolares. Laborum: inspector general 0, jefe UTP sin carga. Computrabajo (trabajo-de-jefe-de-utp): extracción de enlaces funcionó; Jefe UTP Santiago Centro y Director de Colegio (RM) descartados por empleador anónimo ('Importante empresa del sector'/'Colegio'), La Reina ídem y su URL devolvió 400. Nube: 6 búsquedas estándar (concurso director, jefe UTP SLEP, inspector general, profesor historia, convivencia Valparaíso/Rancagua, coordinador académico); abierta en Chiletrabajos la ficha 3904553 (reemplazo Historia San Miguel, nueva); descartadas 3931568 (todas las asignaturas, colegio sin nombre), 3930796 (expirada), 3908272 (matemáticas), 3898801 (preuniversitario). Sin revisar: Indeed, sitios de SLEP y redes de colegios. Retiradas por regla de vencimiento (1): slep-santa-corina-director-a-de-establecimiento-6-concursos-abiertos-maipu-y-cerrillos."
-    },
-    {
-      "date": "2026-12-04",
-      "found": 11,
-      "new": 0,
-      "closed": 2,
-      "note": "Navegador: Claude in Chrome (un solo navegador conectado; todo funcionó). Datos base descargados con curl del sitio publicado y GitHub para data.json y merge.py. Directores para Chile (convocatorias.aspx) funcionó: 77 abiertas, ninguna nueva en Metropolitana, Valparaíso ni O'Higgins; Cartagena ya no figura (plazo 03-12) y se cierra; Chorombo Bajo vence hoy 04-12 23:59. Chiletrabajos: 3884360 y 3930181 abren y siguen vigentes; 3936528 (historia 40 h, La Florida) descartada por sostenedor genérico sin nombre; 3891577 expirada y sin relación. LinkedIn (geoId 104621616, 5 consultas: director colegio, inspector general, jefe UTP, encargado convivencia escolar, profesor historia) funcionó pero devolvió ruido o cargos fuera de alcance (preuniversitario, universidades, inspector de patio, programas sociales); ficha de Lampa dice 'Not currently accepting applications' y se cierra; Quinta Normal sigue publicada. Laborum (director de colegio: 0; profesor de historia: 1 aviso de Concepción, fuera de región y vencido). Empleos Públicos: portada sin cargos escolares, no se aplicó buscador. Nube: 3 búsquedas estándar sin avisos nuevos verificables; aviso de Escuelas Pías (profesor de historia, 24-11) visto solo como relacionado, no se pudo abrir la ficha, no incorporado. Computrabajo, Indeed, sitios de SLEP y redes de colegios no se revisaron."
     }
   ]
 }
